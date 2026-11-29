@@ -19,7 +19,6 @@ More at [prixedox.github.io](https://prixedox.github.io/).
 - [life-os](https://github.com/prixedox/life-os): personal AI agent with memory over my own notes and calendar
 - [portfolio-balances](https://github.com/prixedox/portfolio-balances): daily portfolio snapshots via GitHub Actions with a Pages dashboard
 - [shortcut-trainer](https://github.com/prixedox/shortcut-trainer): terminal game for learning keyboard shortcuts and CLI commands
-- [dirwatcher](https://github.com/prixedox/dirwatcher): directory watcher in C#
 
 ## 🌐 Web
 - [vzdelej-se](https://github.com/prixedox/vzdelej-se): interactive Czech math and physics lessons
