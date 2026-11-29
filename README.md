@@ -22,7 +22,9 @@ More at [prixedox.github.io](https://prixedox.github.io/).
 ## 🌐 Web
 - [vzdelej-se](https://github.com/prixedox/vzdelej-se): interactive Czech math and physics lessons
 - [housetour](https://github.com/prixedox/housetour): 360° virtual house tours (Vite + Photo Sphere Viewer)
-- [tamatcha](https://github.com/prixedox/tamatcha): website for a matcha bar in Ostrava (WebGL)
+- [Tamatcha](https://tamatcha.cz/): website for a matcha bar in Ostrava (WebGL)
+- [Vikymont](https://www.vikymont.cz/): website and 360° tours for a timber-house builder
+- [Beskydská chalupa](https://www.beskydskachalupa.cz/): website and 360° tour for a holiday cottage
 
 ## 🧩 Puzzles
 - [advent-of-code](https://github.com/prixedox/advent-of-code): Advent of Code 2023 (Python), 2024 (C#) and Advent of Data Science 2023
