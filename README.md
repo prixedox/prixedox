@@ -4,6 +4,7 @@ I build games, small tools and web experiments. Mostly TypeScript, vanilla JS, P
 More at [prixedox.github.io](https://prixedox.github.io/).
 
 ## 🎮 Games
+- [come-up](https://github.com/prixedox/come-up): co-op crime empire for 1–4 players in Godot
 - [hradov91](https://github.com/prixedox/hradov91): open-world early-90s Czech/Slovak city in Godot, every mesh, texture and sound generated in code (with its [shared engine](https://github.com/prixedox/my-games-engine))
 - [voidheim](https://github.com/prixedox/voidheim) (Outhold): survival on an alien moon, Three.js + TypeScript
 - [driftworks](https://github.com/prixedox/driftworks): walk-around 2.5D factory-automation game for web and mobile (PixiJS, deterministic Web Worker sim)
