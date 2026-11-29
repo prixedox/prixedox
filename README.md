@@ -16,7 +16,6 @@ More at [prixedox.github.io](https://prixedox.github.io/).
 
 ## 🛠️ Tools and AI
 - [deepthought](https://github.com/prixedox/deepthought): deep-research agent as a LangGraph state machine, running on a local 3B model
-- [life-os](https://github.com/prixedox/life-os): personal AI agent with memory over my own notes and calendar
 - [portfolio-balances](https://github.com/prixedox/portfolio-balances): daily portfolio snapshots via GitHub Actions with a Pages dashboard
 - [shortcut-trainer](https://github.com/prixedox/shortcut-trainer): terminal game for learning keyboard shortcuts and CLI commands
 
@@ -26,4 +25,4 @@ More at [prixedox.github.io](https://prixedox.github.io/).
 - [tamatcha](https://github.com/prixedox/tamatcha): website for a matcha bar in Ostrava (WebGL)
 
 ## 🧩 Puzzles
-- [AoC2024](https://github.com/prixedox/AoC2024) · [advent-of-code-2023](https://github.com/prixedox/advent-of-code-2023) · [advent-of-data-science-2023](https://github.com/prixedox/advent-of-data-science-2023)
+- [advent-of-code](https://github.com/prixedox/advent-of-code): Advent of Code 2023 (Python), 2024 (C#) and Advent of Data Science 2023
